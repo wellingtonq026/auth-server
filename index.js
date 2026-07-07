@@ -5,9 +5,7 @@ app.use(express.json());
 // ── Lista de usuários ──
 const USUARIOS = {
   "joao": "senha123",
-  "will": "moura",
   "joais": "saturnino",
-  "renan": "alfa",
 };
 
 // ── Sessões ativas: { usuario: { token, lastSeen } } ──
